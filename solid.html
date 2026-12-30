@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>고체물리 실험실 | M² Lab</title>
-<meta name="description" content="비열부터 스핀파까지, 고체물리의 핵심 생각 열두 가지를 직접 움직여 보는 시뮬레이션. 설치나 로그인 없이 휴대전화와 노트북에서 바로 열립니다. 충북대학교 M² Lab.">
+<meta name="description" content="비열부터 스핀파까지, 직접 움직여 보는 고체물리 시뮬레이션. 설치나 로그인 없이 휴대전화와 노트북에서 바로 열립니다.">
 <link rel="canonical" href="https://m2lab-cbnu.github.io/solid.html">
 <meta name="theme-color" content="#0E2A4D">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="M² Lab">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="고체물리 실험실">
-<meta property="og:description" content="비열부터 스핀파까지, 직접 움직여 보는 고체물리 시뮬레이션 열두 개. 설치나 로그인 없이 바로 열립니다.">
+<meta property="og:description" content="비열부터 스핀파까지, 직접 움직여 보는 고체물리 시뮬레이션. 설치나 로그인 없이 바로 열립니다.">
 <meta property="og:url" content="https://m2lab-cbnu.github.io/solid.html">
 <meta property="og:image" content="https://m2lab-cbnu.github.io/images/og-solid.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="고체물리 실험실. 용수철로 이어진 여섯 원자의 고리">
+<meta property="og:image:alt" content="고체물리 실험실. 용수철로 이어진 원자 고리">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="https://m2lab-cbnu.github.io/images/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="https://m2lab-cbnu.github.io/images/apple-touch-icon.png">
@@ -55,27 +55,23 @@ body.in .bar .here{display:flex}body.in .top{display:none}
 nav{position:sticky;top:0;z-index:5;background:var(--copd)}
 nav div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#ffffff8c transparent;padding-block:6px}
 nav a{flex:none;color:#fff;text-decoration:none;padding:8px 12px;border-radius:8px;font-size:15px;line-height:1.3;min-height:40px;display:flex;align-items:center;gap:7px}
-nav a b{font-weight:600;color:#ffd9c6;font-variant-numeric:tabular-nums}
-nav a[aria-current=page]{background:#fff;color:#7a2f10}nav a[aria-current=page] b{color:#7a2f10}
+nav a[aria-current=page]{background:#fff;color:#7a2f10}
 @media(max-width:700px){.top .wrap{grid-template-columns:1fr}.top canvas{max-width:320px;margin-inline:auto}}
 </style>
 <div class="bar"><div class="wrap"><a class="m2" href="https://m2lab-cbnu.github.io/"><img src="data:image/png;base64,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" alt="" width="27" height="28">M² Lab</a><a class="here" href="#home">고체물리 실험실</a><a class="more" href="https://m2lab-cbnu.github.io/resources.html">다른 자료</a></div></div>
 <header class="top"><div class="wrap">
   <div><h1>고체물리 실험실</h1>
-  <p>고체물리의 핵심 생각을 직접 움직여 보는 시뮬레이션 열두 개입니다. 충북대학교 대학원 수업에서 쓰려고 만들었고, 누구나 자유롭게 쓸 수 있습니다.</p>
-  <small>큰 숫자는 3주 수업의 며칠째에 쓰는지를 뜻합니다. 고리는 원자 여섯 개로 된 결정이고, 누르면 다음 진동 모드로 바뀝니다.</small>
-  <small lang="en">Twelve interactive simulations for solid state physics, from heat capacity to spin waves. In Korean.</small></div>
-  <canvas id="hero" height="300" role="img" aria-label="용수철로 이어진 여섯 원자의 고리가 진동하는 그림"></canvas>
+  <p>비열부터 스핀파까지, 직접 움직여 보는 고체물리 시뮬레이션</p>
+  <small lang="en">Interactive simulations for solid state physics</small></div>
+  <canvas id="hero" height="300" role="img" aria-label="용수철로 이어진 원자 고리가 진동하는 그림"></canvas>
 </div></header>
 <nav aria-label="시뮬레이션 목록"><div class="wrap" id="nav"></div></nav>
 
 <style>
 main{padding-block:24px 56px}
 #home{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 28px}
-#home a{display:grid;grid-template-columns:52px 1fr;gap:4px 12px;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
-#home a span{grid-row:1/3;font-size:26px;font-weight:700;color:var(--c2);line-height:1.1;font-variant-numeric:tabular-nums}
-#home a span i{display:block;font-style:normal;font-size:13px;font-weight:500;color:var(--mut)}
-#home a strong{font-size:18px;font-weight:600;line-height:1.3}#home a em{font-style:normal;color:var(--mut);font-size:15px;line-height:1.45}
+#home a{display:grid;align-content:start;gap:4px;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+#home a strong{font-size:19px;font-weight:600;line-height:1.3;color:var(--c2)}#home a em{font-style:normal;color:var(--mut);font-size:15px;line-height:1.45}
 #home a:hover strong{text-decoration:underline;text-underline-offset:4px}
 .sim{display:none}.sim.on{display:block}
 .sim h2{font-size:clamp(24px,3.4vw,34px);line-height:1.2;font-weight:700;letter-spacing:-.01em}
@@ -122,7 +118,7 @@ input[type=range]{width:100%;height:32px;accent-color:var(--c1);margin:0;backgro
 <ol class="todo"><li>온도를 0에 두고 전자가 몇 번째 줄까지 차는지 보세요.</li><li>온도를 1로 올리세요. 최근에 자리를 옮긴 전자(진한 색)는 어느 줄에 몰려 있나요?</li><li>온도를 1, 2, 3, 4로 바꾸며 에너지를 기록하세요. 에너지는 T에 비례하나요, T²에 비례하나요?</li></ol>
 <p class="note">준위 간격을 1로 둔 단위입니다. 한 줄에 스핀이 다른 두 자리가 있고, 전자는 24개입니다. 전자 수가 적어서 기록한 에너지는 아주 큰 금속의 직선보다 조금 낮게 나옵니다.</p></section>
 
-<section class="sim" id="s-phonon"><h2>여섯 원자 사슬</h2><p class="q">고체 속 소리에는 왜 최고음이 있을까?</p>
+<section class="sim" id="s-phonon"><h2>원자 사슬</h2><p class="q">고체 속 소리에는 왜 최고음이 있을까?</p>
 <div class="lab"><div class="stage"><div class="two"><canvas id="phonon-c" role="img" aria-label="진동하는 원자 고리"></canvas><canvas id="phonon-g" role="img" aria-label="분산관계 그래프"></canvas></div><canvas id="phonon-w" role="img" aria-label="원자의 변위와 파동"></canvas></div><div class="ctl" id="phonon-k"></div></div>
 <ol class="todo"><li>모드 번호 p를 0부터 3까지 올리며 어느 모드가 가장 빨리 떨리는지 보세요.</li><li>p를 4, 5, 6으로 더 올려 보세요. 앞에서 본 어느 모드와 같은 움직임인가요?</li><li>'짧은 파동 겹쳐 보기'를 켜고, 두 파동이 원자가 있는 자리에서 만나는지 확인하세요.</li><li>원자를 두 종류로 바꾸고 소리 가지와 광학 가지의 움직임을 비교하세요.</li></ol></section>
 
@@ -142,7 +138,7 @@ input[type=range]{width:100%;height:32px;accent-color:var(--c1);margin:0;backgro
 <div class="lab"><div class="stage"><div class="two"><canvas id="carrier-c" role="img" aria-label="띠 그림과 페르미 준위"></canvas><canvas id="carrier-g" role="img" aria-label="온도 역수와 전자 밀도"></canvas></div></div><div class="ctl" id="carrier-k"></div></div>
 <ol class="todo"><li>도핑 없는 실리콘을 300 K에 두고 전자 밀도를 읽으세요.</li><li>도너를 10¹⁶개까지 넣으면 전자와 정공은 각각 몇 배가 되나요? n과 p의 곱은 변하나요?</li><li>온도를 100 K 아래로, 또 700 K 위로 옮겨 세 구간(얼어붙음, 도핑, 고유)을 찾으세요.</li><li>SiC로 바꾸면 고온에서 무엇이 달라지나요?</li></ol></section>
 
-<section class="sim" id="s-cmos"><h2>사람 NAND</h2><p class="q">전류를 막고 여는 것이 어떻게 계산이 될까?</p>
+<section class="sim" id="s-cmos"><h2>CMOS와 NAND</h2><p class="q">전류를 막고 여는 것이 어떻게 계산이 될까?</p>
 <div class="lab"><div class="stage"><svg id="cmos-s" viewBox="0 0 560 340" role="img" aria-label="CMOS 회로도"></svg><canvas id="cmos-g" role="img" aria-label="게이트 전압과 전류"></canvas></div><div class="ctl" id="cmos-k"></div></div>
 <ol class="todo"><li>NAND를 고르고 A, B를 눌러 네 경우의 출력을 모두 확인하세요.</li><li>어느 경우에도 위(전원)에서 아래(접지)로 바로 뚫린 길이 없는지 보세요.</li><li>반가산기로 바꿔 1+1을 계산하세요. 트랜지스터는 모두 몇 개인가요?</li><li>아래 그래프에서 온도를 77 K로 낮추면 꺼짐 전류는 어떻게 되나요?</li></ol></section>
 
@@ -157,15 +153,15 @@ input[type=range]{width:100%;height:32px;accent-color:var(--c1);margin:0;backgro
 
 <section class="sim" id="s-fmr"><h2>자기공명과 스핀파</h2><p class="q">스핀은 어떤 박자로 밀어야 크게 흔들릴까?</p>
 <div class="lab"><div class="stage"><div class="two"><canvas id="fmr-c" role="img" aria-label="세차하는 스핀"></canvas><canvas id="fmr-g" role="img" aria-label="흡수 신호와 공명 그래프"></canvas></div></div><div class="ctl" id="fmr-k"></div></div>
-<ol class="todo"><li>YIG를 고르고 주파수를 5 GHz에 두세요. 자기장을 움직여 원뿔이 가장 크게 벌어지는 곳을 찾아 '기록'하세요.</li><li>주파수를 바꿔 다섯 점을 모으세요. 직선인가요, 휘었나요?</li><li>전자스핀(ESR)으로 바꿔 같은 일을 하고 두 결과를 비교하세요.</li><li>'스핀파' 보기에서 p를 0~3으로 바꾸고, '여섯 원자 사슬'에서 본 모드와 비교하세요.</li></ol></section>
+<ol class="todo"><li>YIG를 고르고 주파수를 5 GHz에 두세요. 자기장을 움직여 원뿔이 가장 크게 벌어지는 곳을 찾아 '기록'하세요.</li><li>주파수를 바꿔 다섯 점을 모으세요. 직선인가요, 휘었나요?</li><li>전자스핀(ESR)으로 바꿔 같은 일을 하고 두 결과를 비교하세요.</li><li>'스핀파' 보기에서 p를 0~3으로 바꾸고, '원자 사슬'에서 본 모드와 비교하세요.</li></ol></section>
 </main>
 <style>
 footer{border-top:1px solid var(--line);font-size:15px;color:var(--mut)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;padding-block:20px 32px}
-footer p{max-width:46em}footer nav{all:unset;display:flex;flex-wrap:wrap;gap:4px 18px}
+footer nav{all:unset;display:flex;flex-wrap:wrap;gap:4px 18px}
 footer nav a{all:unset;cursor:pointer;color:var(--c1);text-decoration:underline;text-underline-offset:4px}footer nav a:focus-visible{outline:3px solid var(--c1);outline-offset:2px}
 </style>
-<footer><div class="wrap"><p>차례는 Steven H. Simon, <i lang="en">The Oxford Solid State Basics</i>(한국어판 《고체물리학 기초》)를 따릅니다.<br>M² Lab, 충북대학교 물리교육과</p><nav aria-label="M² Lab"><a href="https://m2lab-cbnu.github.io/">홈페이지</a><a href="https://m2lab-cbnu.github.io/resources.html">다른 자료</a><a href="https://m2lab-cbnu.github.io/#contact">문의</a></nav></div></footer>
+<footer><div class="wrap"><nav aria-label="M² Lab"><a href="https://m2lab-cbnu.github.io/">홈페이지</a><a href="https://m2lab-cbnu.github.io/resources.html">다른 자료</a><a href="https://m2lab-cbnu.github.io/#contact">문의</a></nav></div></footer>
 <div hidden id="sw"></div>
 <script>
 {
@@ -227,7 +223,7 @@ function sim(id,day,name,q,make){SIMS[id]={id,day,name,q,make,inst:null}}
 /* 고유값(대칭 실행렬, 야코비) */
 function eigSym(A){const n=A.length,a=A.map(r=>r.slice()),V=a.map((_,i)=>a.map((_,j)=>+(i===j)));for(let sw=0;sw<60;sw++){let off=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)off+=a[i][j]**2;if(off<1e-18)break;for(let p=0;p<n;p++)for(let q=p+1;q<n;q++){if(Math.abs(a[p][q])<1e-14)continue;const th=(a[q][q]-a[p][p])/(2*a[p][q]),t=Math.sign(th||1)/(Math.abs(th)+Math.sqrt(th*th+1)),c=1/Math.sqrt(t*t+1),s=t*c;for(let k=0;k<n;k++){const x=a[k][p],y=a[k][q];a[k][p]=c*x-s*y;a[k][q]=s*x+c*y}for(let k=0;k<n;k++){const x=a[p][k],y=a[q][k];a[p][k]=c*x-s*y;a[q][k]=s*x+c*y}for(let k=0;k<n;k++){const x=V[k][p],y=V[k][q];V[k][p]=c*x-s*y;V[k][q]=s*x+c*y}}}
   const ix=[...Array(n).keys()].sort((i,j)=>a[i][i]-a[j][j]);return{w:ix.map(i=>a[i][i]),v:ix.map(i=>V.map(r=>r[i]))}}
-/* ---------- 2일차 비열 ---------- */
+/* ---------- 비열 ---------- */
 sim('heat',2,'비열 맞추기','다이아몬드는 왜 3R에 못 미칠까?',id=>{
   const DATA={dia:{t:[222.4,262.4,283.7,306.4,331.3,413.5,479.2,520,879.7,1079.7,1258],c:[.384,.578,.683,.798,.928,1.343,1.656,1.833,2.671,2.720,2.781].map(v=>v/3),max:1300,min:100},
     cu:{t:[20,25,30,40,50,60,70,80,90,100,120,140,160,180,200,220,240,260,280,298.15],c:[.462,.963,1.693,3.740,6.154,8.595,10.86,12.85,14.56,16.01,18.25,19.87,21.05,21.94,22.63,23.17,23.61,23.97,24.27,24.44].map(v=>v/24.943),max:310,min:12}};
@@ -244,7 +240,7 @@ sim('heat',2,'비열 맞추기','다이아몬드는 왜 3R에 못 미칠까?',id
     const e=Math.sqrt(D.t.reduce((s,t,i)=>s+(f(t/th.v)-D.c[i])**2,0)/D.t.length);R.e.set((e*100).toFixed(1)+' % (3R 기준)');R.lo.set((f(D.t[0]/th.v)/D.c[0]).toFixed(2)+'배')}
   return{draw}});
 
-/* ---------- 3일차 드루드 ---------- */
+/* ---------- 드루드 ---------- */
 sim('drude',3,'전자 핀볼','부딪히는데 전류는 어떻게 일정할까?',id=>{
   const N=140,W=600,H=230,K=kit(id,k=>{if(k==='sg')rec.length=0;if(k==='tau'||k==='E'||k==='B'||k==='sg'){avg=0;aw=0}drawG()});
   const E=K.slider('E','전기장 E',0,1,.05,.4,v=>v.toFixed(2)),tau=K.slider('tau','평균 충돌 간격 τ',.3,2,.1,1,v=>v.toFixed(1)),B=K.slider('B','자기장 B',-1,1,.1,0,v=>v.toFixed(1)),sg=K.seg('sg','움직이는 전하',[['m','음(전자)'],['p','양(정공)']],'m');
@@ -272,7 +268,7 @@ sim('drude',3,'전자 핀볼','부딪히는데 전류는 어떻게 일정할까?
     if(!rec.length)a.msg("전기장을 바꿔 가며 '기록'을 누르면 점이 찍힙니다")}
   return{frame(dt){for(let i=0;i<3;i++)step(Math.min(dt,.04)*1.2);draw()},draw(){draw();drawG()}}});
 
-/* ---------- 4일차 페르미 ---------- */
+/* ---------- 페르미 ---------- */
 sim('fermi',4,'페르미 극장','전자는 왜 비열에 보이지 않을까?',id=>{
   const L=26,NE=24,K=kit(id,k=>{if(k==='T'){acc.fill(0);an=0;Us=0;Un=0}});
   const T=K.slider('T','온도 (준위 간격 단위)',0,5,.25,0,v=>v===0?'0 (절대영도)':v.toFixed(2)),row=K.row(),rec=[];
@@ -292,8 +288,8 @@ sim('fermi',4,'페르미 극장','전자는 왜 비열에 보이지 않을까?',
     else{const a=axes(F,{xlim:[0,26],ylim:[0,90],xl:'T²',yl:'U−U₀',l:36});a.fn(x=>Math.PI**2/3*x,al(C.c1,.6),2);a.dots(rec.map(([t,u])=>[t*t,u]),C.c2,5);if(!rec.length)a.msg('온도를 바꾸고 기록하세요')}
     const m=hot.flat().filter((v,i)=>v>.25).length;R.m.set(m+'명 / '+NE+'명');R.u.set(Un?(Us/Un).toFixed(1):'0');R.c.set(T.v?((2*Math.PI**2/3*T.v)/(1.0*NE)*100).toFixed(0)+' %':'0 %')}
   return{frame(dt){clock+=dt;if(clock>.09){clock=0;for(let i=0;i<5;i++)sweep();for(const h of hot){h[0]*=.75;h[1]*=.75}draw()}},draw}});
-/* ---------- 5일차 포논 ---------- */
-sim('phonon',5,'여섯 원자 사슬','소리에는 왜 최고음이 있을까?',id=>{
+/* ---------- 포논 ---------- */
+sim('phonon',5,'원자 사슬','소리에는 왜 최고음이 있을까?',id=>{
   const K=kit(id,k=>{if(k==='N')p.range(kind.v==='two'?-N.v/2:-N.v,kind.v==='two'?N.v/2:N.v);if(k==='kind'){p.v=1;p.range(kind.v==='two'?-N.v/2:-N.v,kind.v==='two'?N.v/2:N.v);r.el.hidden=br.el.hidden=kind.v!=='two';al2.el.hidden=kind.v==='two'}});
   const kind=K.seg('kind','원자',[['one','한 종류'],['two','두 종류']],'one');
   const N=K.slider('N','원자 수 N',4,16,2,6),p=K.slider('p','모드 번호 p',-6,6,1,1);
@@ -323,7 +319,7 @@ sim('phonon',5,'여섯 원자 사슬','소리에는 왜 최고음이 있을까?'
     const M=two?n/2:n,deg=360*p.v/M;R.k.label(two?'이웃 낱칸과의 위상차':'이웃과의 위상차 ka');R.k.set(deg.toFixed(0)+'°');R.w.set((s.w/s.wm).toFixed(3));let P=((p.v%M)+M)%M;if(P>M/2)P-=M;R.e.set(P===p.v?'(기본 범위 안)':'p = '+P)}
   return{frame(dt){t+=dt*sp.v*2;draw()},draw}});
 
-/* ---------- 6일차 역격자 ---------- */
+/* ---------- 역격자 ---------- */
 sim('lattice',6,'격자와 역격자','격자를 넓히면 회절 점은 왜 가까워질까?',id=>{
   const PR={sq:[[1,0],[0,1]],re:[[1.45,0],[0,1]],hx:[[1,0],[.5,.8660254]],ob:[[1,0],[.35,1.1]],ho:[[1.2,0],[.6,1.0392305]]};let a1=[1,0],a2=[0,1];
   const K=kit(id,k=>{if(k==='pre'){[a1,a2]=PR[pre.v].map(v=>v.slice());if(pre.v==='ho'){ba.v='y';u.v=.333;v.v=.333;f2.v=1}else ba.v='n'}for(const s of[u,v,f2])s.el.hidden=ba.v==='n';draw()});
@@ -346,7 +342,7 @@ sim('lattice',6,'격자와 역격자','격자를 넓히면 회절 점은 왜 가
   cv.onpointermove=e=>{if(!drag)return;const p=pos(e).map(x=>Math.round(x*20)/20),o=drag===1?a2:a1;if(Math.abs(p[0]*o[1]-p[1]*o[0])<.25||Math.hypot(...p)<.45||Math.hypot(...p)>2.4)return;if(drag===1)a1=p;else a2=p;draw()};cv.onpointerup=cv.onpointercancel=()=>drag=null;
   return{draw}});
 
-/* ---------- 7일차 가루 회절 ---------- */
+/* ---------- 가루 회절 ---------- */
 sim('xrd',7,'가루 회절 탐정','봉우리 위치만으로 구조를 맞힐 수 있을까?',id=>{
   const fccp=[[0,0,0],[.5,.5,0],[.5,0,.5],[0,.5,.5]],sh=(b,d)=>b.map(p=>p.map((x,i)=>x+d[i]));
   const ST={sc:['단순입방',[[[0,0,0]],1]],bcc:['체심입방',[[[0,0,0],[.5,.5,.5]],1]],fcc:['면심입방',[fccp,1]],dia:['다이아몬드',[fccp,1,sh(fccp,[.25,.25,.25]),1]],nacl:['NaCl형',[fccp,11,sh(fccp,[.5,.5,.5]),17]],cscl:['CsCl형',[[[0,0,0]],55,[[.5,.5,.5]],17]]};
@@ -361,7 +357,7 @@ sim('xrd',7,'가루 회절 탐정','봉우리 위치만으로 구조를 맞힐 �
     if(lb.v==='y'){let last=-9;ax.g.fillStyle=C.ink;for(const q of mine)if(q.x<120&&q.x>20&&q.I>.02&&q.x-last>4){ax.txt(q.n,q.x,Math.min(1.09,q.I+.05),C.ink,'center');last=q.x}}
     if(cu){let s=0;const A=cu.slice(0,5);for(let i=0;i<A.length;i++)s=Math.max(s,Math.abs((mine[i]?.x??180)-A[i].x));R.m.set(s>30?'30° 넘게':'최대 '+s.toFixed(2)+'°');R.s.set(s<.35?'잘 맞습니다':s<3?'가깝습니다':'다른 구조이거나 a가 다릅니다')}else{R.m.set('-');R.s.set('비교할 시료 없음')}}
   return{draw}});
-/* ---------- 9일차 띠 ---------- */
+/* ---------- 띠 ---------- */
 sim('band',9,'띠 만들기','원자가 모이면 준위는 어떻게 띠가 될까?',id=>{
   const K=kit(id,k=>{vis();draw()});
   const view=K.seg('vw','보기',[['tb','원자 이어 붙이기'],['nf','약한 퍼텐셜']],'tb');
@@ -392,7 +388,7 @@ sim('band',9,'띠 만들기','원자가 모이면 준위는 어떻게 띠가 될
       [['퍼텐셜 V(x), 원자는 골짜기에 있다',x=>-2*V.v*Math.cos(TAU*(x)),C.mut],['위 띠 바닥의 |ψ|²',x=>rho(1,x+.5),C.c3],['아래 띠 꼭대기의 |ψ|²',x=>rho(0,x+.5),C.c1]].forEach(([s,f,c],i)=>{const b=axes(G,{y:i*(h+8),h,xlim:[-1.5,1.5],ylim:i?[0,2.4]:[-5.4,5.4],l:12,b:14,xt:[],yt:[]});b.fn(f,c,2.4);for(const x of[-1,0,1])dot(b.g,b.X(x),b.y0,5,C.c2,C.pan);b.g.fillStyle=C.ink;b.g.textAlign='left';b.g.textBaseline='top';b.g.fillText(s,10,b.y1-19)})}}
   vis();return{draw}});
 
-/* ---------- 10일차 캐리어 ---------- */
+/* ---------- 캐리어 ---------- */
 sim('carrier',10,'반도체 캐리어','불순물 하나가 왜 그렇게 큰 차이를 만들까?',id=>{
   const M={si:['실리콘',1.12,1.08,.81,.045],ge:['저마늄',.66,.55,.37,.012],ga:['GaAs',1.42,.067,.47,.006],sic:['SiC',3.26,.77,1.0,.08]};const kb=8.617333e-5;
   const K=kit(id,()=>draw()),mt=K.seg('mt','물질',Object.entries(M).map(([k,v])=>[k,v[0]]),'si'),ty=K.seg('ty','도핑',[['i','없음'],['n','도너(n형)'],['p','억셉터(p형)']],'n');
@@ -411,8 +407,8 @@ sim('carrier',10,'반도체 캐리어','불순물 하나가 왜 그렇게 큰 �
     R.n.set(sci(s.n));R.p.set(sci(s.p));R.q.set(sci(s.n*s.p));R.e.set((s.Eg-s.mu).toFixed(2)+' eV')}
   return{draw}});
 
-/* ---------- 11일차 CMOS ---------- */
-sim('cmos',11,'사람 NAND','막고 여는 것이 어떻게 계산이 될까?',id=>{
+/* ---------- CMOS ---------- */
+sim('cmos',11,'CMOS와 NAND','막고 여는 것이 어떻게 계산이 될까?',id=>{
   const K=kit(id,()=>draw()),ci=K.seg('ci','회로',[['not','NOT'],['nand','NAND'],['nor','NOR'],['add','반가산기']],'nand'),A=K.seg('A','입력 A',[[0,'0 (낮은 전압)'],[1,'1 (높은 전압)']],0),B=K.seg('B','입력 B',[[0,'0 (낮은 전압)'],[1,'1 (높은 전압)']],0);
   const R=K.read([['o','출력'],['t','트랜지스터 수'],['p','전원에서 접지로 뚫린 길']]),tb=document.createElement('table');tb.className='tt';K.host.append(tb);const seen={};
   const T=K.slider('T','온도 (아래 그래프)',77,400,1,300,v=>v+' K'),VT=K.slider('VT','문턱 전압',.1,.5,.01,.3,v=>v.toFixed(2)+' V');const Q=K.read([['s','전류를 10배 바꾸는 최소 전압'],['r','켜짐 ÷ 꺼짐 전류']]);
@@ -432,7 +428,7 @@ sim('cmos',11,'사람 NAND','막고 여는 것이 어떻게 계산이 될까?',i
     const ph=8.617333e-5*T.v,I=v=>(ph*Math.log(1+Math.exp(clamp((v-VT.v)/2/ph,-300,300))))**2,Fg=fit($('cmos-g'),250),ax=axes(Fg,{xlim:[0,.7],ylim:[1e-13,1],logy:1,xl:'게이트 전압 (V)',yl:'전류 (로그 눈금, 상대값)',l:46,nx:7});ax.fn(I,C.c1,2.6);ax.v(VT.v,C.mut,'문턱');ax.dots([[0,I(0)],[.7,I(.7)]],C.c2,6);ax.txt('꺼짐',0,Math.max(I(0),3e-13),C.ink,'left',-14);ax.txt('켜짐',.7,I(.7),C.ink,'right',16);
     Q.s.set((ph*Math.log(10)*1000).toFixed(1)+' mV');const r=I(.7)/I(0);Q.r.set(r>1e6?'10'+sup(Math.round(Math.log10(r)))+'배쯤':Math.round(r).toLocaleString('ko-KR')+'배')}
   return{draw}});
-/* ---------- 12·13일차 이징 ---------- */
+/* ---------- 이징 ---------- */
 sim('ising',13,'이징 자석','눈치만 보는데 어떻게 한 방향이 될까?',id=>{
   const L=80,N=L*L,s=new Int8Array(N),rec=[],loop=[];let M=0,hist=[],hy=false,ph=0;const K=kit(id,k=>{if(k==='see')hist=[];if(k==='hy'){hy=mode.v==='y';loop.length=0;ph=0;H.v=0}if(k==='T'){hist=[];loop.length=0}});
   const see=K.seg('see','스핀이 보는 것',[['nn','이웃 네 개'],['mf','모두의 평균']],'nn'),T=K.slider('T','온도 (J/k_B)',.5,5,.05,3.5,v=>v.toFixed(2)),H=K.slider('H','바깥 자기장',-1,1,.05,0,v=>v.toFixed(2)),mode=K.seg('hy','자기장 저절로 흔들기 (이력 곡선)',[['n','끄기'],['y','켜기']],'n');
@@ -450,7 +446,7 @@ sim('ising',13,'이징 자석','눈치만 보는데 어떻게 한 방향이 될�
     R.m.set((M/N).toFixed(2));R.a.set(Math.abs(avg()).toFixed(2))}
   return{frame(dt){if(hy){ph+=dt*.55;H.v=Math.round(Math.sin(ph)*40)/40;const n=T.v<1?2:3;for(let i=0;i<n;i++)sweep();loop.push([Math.sin(ph),M/N]);if(loop.length>1500)loop.shift()}else for(let i=0;i<4;i++)sweep();hist.push(Math.abs(M/N));if(hist.length>150)hist.shift();draw()},draw}});
 
-/* ---------- 13일차 홉필드 ---------- */
+/* ---------- 홉필드 ---------- */
 sim('hopfield',13,'기억하는 자석','자석이 어떻게 그림을 떠올릴까?',id=>{
   const W=12,N=W*W,seg=(f)=>{const o=new Int8Array(N).fill(-1);for(let y=0;y<W;y++)for(let x=0;x<W;x++)if(f(x,y))o[y*W+x]=1;return o},in_=(v,a,b)=>v>=a&&v<=b;
   const LT={'ㄱ':seg((x,y)=>y<=3||x>=8),'ㅁ':seg((x,y)=>x<=1||x>=10||y<=1||y>=10),'ㅅ':seg((x,y)=>Math.abs(x-(5.5-(y-1)*.5))<1.9||Math.abs(x-(5.5+(y-1)*.5))<1.9),'ㅣ':seg((x,y)=>in_(x,3,8)),'ㅡ':seg((x,y)=>in_(y,3,8)),'ㅌ':seg((x,y)=>x<=2||y<=1||y>=10||in_(y,5,6))};
@@ -471,7 +467,7 @@ sim('hopfield',13,'기억하는 자석','자석이 어떻게 그림을 떠올릴
     const P=pats(),nm=[...mem,...EX.slice(0,ex.v).map((_,i)=>'무늬 '+(i+1))];let b=-1,bn='-';P.forEach((p,k)=>{let o=0;for(let i=0;i<N;i++)o+=p[i]*s[i];o=Math.abs(o)/N;if(o>b){b=o;bn=nm[k]}});R.p.set(P.length+'개');R.c.set((P.length/N).toFixed(3)+' (한계 약 0.14)');R.b.set(P.length?bn+' '+Math.round((1+b)/2*100)+'% 일치':'-')}
   learn();let c=0;return{frame(dt){c+=dt;if(run&&c>.05){c=0;step();draw()}},draw}});
 
-/* ---------- 14일차 자기공명 ---------- */
+/* ---------- 자기공명 ---------- */
 sim('fmr',14,'자기공명과 스핀파','스핀은 어떤 박자에 크게 흔들릴까?',id=>{
   const SA={esr:['전자스핀(ESR)',0,.0012],yig:['YIG 박막',.1755,.0025],py:['퍼멀로이 박막',1.0,.006]},gm=28.0,f0=(B,m)=>gm*Math.sqrt(B*(B+m)),Bres=(f,m)=>(-m+Math.sqrt(m*m+4*(f/gm)**2))/2;
   const K=kit(id,k=>{if(k==='sa')rec.length=0;vis();draw()}),vw=K.seg('vw','보기',[['res','공명 찾기'],['wave','스핀파']],'res'),sa=K.seg('sa','시료',Object.entries(SA).map(([k,v])=>[k,v[0]]),'yig'),f=K.slider('f','마이크로파 주파수',1,12,.5,5,v=>v.toFixed(1)+' GHz'),B=K.slider('B','자기장',0,.45,.001,.06,v=>v.toFixed(3)+' T');
@@ -484,17 +480,17 @@ sim('fmr',14,'자기공명과 스핀파','스핀은 어떤 박자에 크게 흔�
         const q=Math.sin(ph)*26;arrow(g,w*.12,h*.55,q,0,C.c3,3,9);g.fillStyle=C.mut;g.textAlign='center';g.fillText('마이크로파',w*.13,h*.55+24);R.a.set((th*57.3).toFixed(0)+'° (과장해서 그림)');R.b.set((amp(B.v,f.v)*100).toFixed(0)+' %');
         const G=fit($('fmr-g'),380),a=axes(G,{h:180,xlim:[0,.45],ylim:[0,1.15],xl:'자기장 (T)',yl:'흡수 신호',l:36,yt:[0,.5,1]}),m=SA[sa.v][1];a.fn(b=>amp(b,f.v),C.c1,2,0,1400);a.dots([[B.v,amp(B.v,f.v)]],C.c2,6);
         const c=axes(G,{y:186,h:194,xlim:[0,.45],ylim:[0,13],xl:'공명 자기장 (T)',yl:'주파수 (GHz)',l:36});if(cu.v==='y')c.fn(b=>f0(b,m),C.c1,2);c.dots(rec,C.c2,5);if(!rec.length)c.msg('신호가 가장 클 때 기록하세요')}
-    else{const n=6,q=TAU*p.v/n,cx=w/2,cy=h/2,Ro=Math.min(w,h)/2-44,ww=(1-Math.cos(q))/2,ph=t*3.2*ww;g.strokeStyle=C.line;g.lineWidth=1.5;g.beginPath();g.arc(cx,cy,Ro,0,TAU);g.stroke();for(let j=0;j<n;j++){const a=-Math.PI/2+TAU*j/n,x=cx+Ro*Math.cos(a),y=cy+Ro*Math.sin(a),z=q*j-ph-Math.PI/2;g.strokeStyle=al(C.mut,.6);g.lineWidth=1.5;g.beginPath();g.arc(x,y,32,0,TAU);g.stroke();arrow(g,x,y,32*Math.cos(z),32*Math.sin(z),C.c2,4.5,13);dot(g,x,y,6,C.c1);g.fillStyle=C.mut;g.textAlign='center';g.fillText(j+1,cx+(Ro-46)*Math.cos(a),cy+(Ro-46)*Math.sin(a))}g.fillStyle=C.mut;g.fillText('위에서 본 여섯 스핀의 세차',cx,cy);R.k.set((360*p.v/n)+'°');R.w.set(ww.toFixed(2));
+    else{const n=6,q=TAU*p.v/n,cx=w/2,cy=h/2,Ro=Math.min(w,h)/2-44,ww=(1-Math.cos(q))/2,ph=t*3.2*ww;g.strokeStyle=C.line;g.lineWidth=1.5;g.beginPath();g.arc(cx,cy,Ro,0,TAU);g.stroke();for(let j=0;j<n;j++){const a=-Math.PI/2+TAU*j/n,x=cx+Ro*Math.cos(a),y=cy+Ro*Math.sin(a),z=q*j-ph-Math.PI/2;g.strokeStyle=al(C.mut,.6);g.lineWidth=1.5;g.beginPath();g.arc(x,y,32,0,TAU);g.stroke();arrow(g,x,y,32*Math.cos(z),32*Math.sin(z),C.c2,4.5,13);dot(g,x,y,6,C.c1);g.fillStyle=C.mut;g.textAlign='center';g.fillText(j+1,cx+(Ro-46)*Math.cos(a),cy+(Ro-46)*Math.sin(a))}g.fillStyle=C.mut;g.fillText('위에서 본 스핀의 세차',cx,cy);R.k.set((360*p.v/n)+'°');R.w.set(ww.toFixed(2));
       const G=fit($('fmr-g'),380),a=axes(G,{xlim:[0,1],ylim:[0,1.12],xl:'ka (π)',yl:cmp.v==='same'?'포논 ω², 전자 E, 마그논 ω':'진동수 (각자 최댓값 = 1)',l:36}),u=x=>(1-Math.cos(Math.PI*x))/2;if(cmp.v==='same')a.fn(u,C.c1,3);else{a.fn(x=>Math.sqrt(u(x)),C.c2,2.6);a.fn(u,C.c1,2.6);a.txt('포논',.3,Math.sqrt(u(.3)),C.ink,'right',-6);a.txt('전자, 마그논',.42,u(.42),C.ink,'left',8)}
       let P=((p.v%6)+6)%6;if(P>3)P=6-P;for(const i of[0,1,2,3])a.dots([[i/3,u(i/3)]],i===P?C.c2:al(C.mut,.9),i===P?7:4)}}
   vis();return{frame(dt){t+=dt;draw()},draw}});
 
 /* ---------- 화면 전환 ---------- */
 {const nav=$('nav'),home=$('home'),list=Object.values(SIMS).sort((a,b)=>a.day-b.day);
- nav.innerHTML='<a href="#home" data-i="home">처음</a>'+list.map(s=>`<a href="#${s.id}" data-i="${s.id}"><b>${s.day}</b>${s.name}</a>`).join('');
- home.innerHTML=list.map(s=>`<a href="#${s.id}"><span>${s.day}<i>일차</i></span><strong>${s.name}</strong><em>${s.q}</em></a>`).join('');
+ nav.innerHTML='<a href="#home" data-i="home">처음</a>'+list.map(s=>`<a href="#${s.id}" data-i="${s.id}">${s.name}</a>`).join('');
+ home.innerHTML=list.map(s=>`<a href="#${s.id}"><strong>${s.name}</strong><em>${s.q}</em></a>`).join('');
  const hero=$('hero');let hp=1,ht=0;hero.onclick=()=>{hp=(hp+1)%4};
- function drawHero(dt){ht+=dt;const F=fit(hero,300),{g,w,h}=F,n=6,cx=w/2,cy=h/2,Ro=Math.min(w,h)/2-44,q=TAU*hp/n,s=Math.abs(Math.sin(q/2)),pt=[...Array(n)].map((_,j)=>{const a=-Math.PI/2+TAU*j/n,u=hp?Math.cos(q*j-ht*3.4*s):Math.sin(ht*.8);return[cx+(Ro+20*u)*Math.cos(a),cy+(Ro+20*u)*Math.sin(a)]});for(let j=0;j<n;j++)spring(g,...pt[j],...pt[(j+1)%n],'#ffd2ba',7,5,22);for(const[x,y]of pt){dot(g,x,y,21,'#fff');dot(g,x,y,16,'#7a2f10')}g.fillStyle='#fff';g.textAlign='center';g.textBaseline='middle';g.font='600 16px '+FONT;g.fillText(['모두 함께','한 바퀴에 한 파장','한 바퀴에 두 파장','이웃과 반대로'][hp],cx,cy)}
+ function drawHero(dt){ht+=dt;const F=fit(hero,300),{g,w,h}=F,n=6,cx=w/2,cy=h/2,Ro=Math.min(w,h)/2-44,q=TAU*hp/n,s=Math.abs(Math.sin(q/2)),pt=[...Array(n)].map((_,j)=>{const a=-Math.PI/2+TAU*j/n,u=hp?Math.cos(q*j-ht*3.4*s):Math.sin(ht*.8);return[cx+(Ro+20*u)*Math.cos(a),cy+(Ro+20*u)*Math.sin(a)]});for(let j=0;j<n;j++)spring(g,...pt[j],...pt[(j+1)%n],'#ffd2ba',7,5,22);for(const[x,y]of pt){dot(g,x,y,21,'#fff');dot(g,x,y,16,'#7a2f10')}g.fillStyle='#fff';g.textAlign='center';g.textBaseline='middle';g.font='600 16px '+FONT;g.fillText(['모두 같은 위상','한 바퀴에 한 파장','한 바퀴에 두 파장','이웃과 반대로'][hp],cx,cy)}
  function go(){let i=location.hash.slice(1);if(!SIMS[i])i='home';document.body.classList.toggle('in',i!=='home');home.style.display=i==='home'?'':'none';for(const s of document.querySelectorAll('.sim'))s.classList.toggle('on',s.id==='s-'+i);
   for(const a of nav.children){const on=a.dataset.i===i;on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on)a.scrollIntoView({block:'nearest',inline:'center'})}
   cur=null;if(i!=='home'){const s=SIMS[i];s.inst??=s.make(i);cur=s.inst;cur.draw()}window.scrollTo(0,0)}
